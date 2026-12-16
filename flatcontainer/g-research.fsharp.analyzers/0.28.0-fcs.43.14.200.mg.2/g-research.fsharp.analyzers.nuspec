@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2011/10/nuspec.xsd">
+  <metadata>
+    <id>G-Research.FSharp.Analyzers</id>
+    <version>0.28.0-fcs.43.14.200.mg.2</version>
+    <authors>David Schaefer, Florian Verdonck</authors>
+    <developmentDependency>true</developmentDependency>
+    <license type="expression">Apache-2.0</license>
+    <licenseUrl>https://licenses.nuget.org/Apache-2.0</licenseUrl>
+    <readme>README.md</readme>
+    <projectUrl>https://g-research.github.io/fsharp-analyzers/</projectUrl>
+    <description>F# analyzers used within G-Research.</description>
+    <releaseNotes>### Changed
+
+- G-Research.FSharp.Analyzers 0.28.0 built from 1e4ce3d27e932e9b6d046c9875982dedf7034563 against FSharp.Compiler.Service 43.14.200-mg.2</releaseNotes>
+    <copyright>Copyright G-Research © 2026</copyright>
+    <tags>F#, fsharp, analyzers, fsharp-analyzer</tags>
+    <repository type="git" url="https://github.com/G-Research/fsharp-analyzers" branch="refs/heads/fshw-60-analyzer-stack" commit="1e4ce3d27e932e9b6d046c9875982dedf7034563" />
+  </metadata>
+</package>
