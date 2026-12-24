@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2011/10/nuspec.xsd">
+  <metadata>
+    <id>MichaelGlass.FSharp.Analyzers</id>
+    <version>0.2.0-alpha.2.fcs.43.14.200.mg.3</version>
+    <authors>Michael Glass</authors>
+    <developmentDependency>true</developmentDependency>
+    <license type="expression">MPL-2.0</license>
+    <licenseUrl>https://licenses.nuget.org/MPL-2.0</licenseUrl>
+    <readme>README.md</readme>
+    <description>F# analyzers for common pitfalls: wildcard matches, ignored Tasks, raw SQL, missing error reporting, restricted calls</description>
+    <repository type="git" url="https://github.com/michaelglass/fsharp-analyzers" commit="f2397931ccb72a7f23834fb4c869c3703554b8b5" />
+  </metadata>
+</package>
